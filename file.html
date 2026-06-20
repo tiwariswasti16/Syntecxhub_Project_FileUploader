@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern File Uploader</title>
+  <link rel="stylesheet" href="file.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="upload-box" id="dropArea">
+    <h2>Upload File</h2>
+    <p>Drag & Drop or Click to Upload</p>
+
+    <input type="file" id="fileInput" hidden>
+
+    <button onclick="document.getElementById('fileInput').click()">
+      Choose File
+    </button>
+
+    <div id="preview"></div>
+  </div>
+</div>
+
+<script src="file.js"></script>
+</body>
+</html>
